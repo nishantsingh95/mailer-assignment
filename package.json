@@ -1,0 +1,48 @@
+{
+  "name": "bulk-email-sender",
+  "version": "2.0.0",
+  "description": "Web-based bulk email sender with user management and WYSIWYG editor",
+  "main": "src/app.ts",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/app.ts",
+    "build": "tsc",
+    "start": "node dist/app.js",
+    "clean": "npx rimraf dist uploads/* logs/* data/users.db",
+    "reset-db": "npx rimraf data/users.db data/scheduler.db",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "email",
+    "bulk-email",
+    "smtp",
+    "nodemailer",
+    "node",
+    "typescript",
+    "authentication",
+    "user-management"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "hono": "^3.12.0",
+    "@hono/node-server": "^1.12.0",
+    "better-sqlite3": "^9.4.0",
+    "nodemailer": "^6.9.8",
+    "xlsx": "^0.18.5",
+    "multer": "^1.4.5-lts.1",
+    "csv-stringify": "^6.4.4",
+    "dotenv": "^16.3.1",
+    "argon2": "^0.31.2"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.8",
+    "@types/nodemailer": "^6.4.14",
+    "@types/multer": "^1.4.11",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
